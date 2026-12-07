@@ -214,6 +214,17 @@
     "added_on": "2026-09-21"
   },
   {
+    "id": "teaching-agents-your-design-system",
+    "title": "Teaching agents your design system",
+    "author": "Sam Rose",
+    "published": "2026-12-07",
+    "kind": "essay",
+    "url": "https://samrose.me/blog/ds-harness/",
+    "description": "Five layers for teaching a coding agent a design system it has never seen, built out in a public companion repo, `design-system-harness`, and following the harness model in Robin Di Capua's \"A design system harness\". Docs are generated from source behind an `llms.txt` that also lists the components that don't exist, `Box`, `Flex`, `Grid` and `Container`, and says to use `Stack`. `AGENTS.md` stays under 60 lines as a router to task skills, held there by tests that fail on its length, on a missing completion rule, or on an invented name that turns out to be exported. A small `ds` CLI answers one lookup per command and redirects invented component names, with an MCP server calling the same functions for agents that can't run a shell. A deterministic `ds check`, the TypeScript compiler and ESLint with no model involved, runs on every edit through a hook. Then evals: eight UI tasks scored on the check and on intent assertions parsed from the JSX, five runs each on Haiku, Sonnet and Opus with and without the harness. Every model passed more with it, Haiku going from 26 to 36 of 40 and Opus from 32 to 40. Adding the layers one at a time put most of Haiku's gain on the generated docs, showed the CLI adding nothing until `AGENTS.md` and the skills told the agent to use it, and left the edit hook with nothing to catch.",
+    "quote": "If it takes too many tries to get the right docs, an agent may start writing from memory (i.e. the data the model was trained on).",
+    "added_on": "2026-12-07"
+  },
+  {
     "id": "agentic-design-systems-in-2026-with-brad-frost",
     "title": "Agentic Design Systems in 2026 with Brad Frost",
     "author": "Brad Frost, on Chromatic's channel",
