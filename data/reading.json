@@ -225,6 +225,17 @@
     "added_on": "2026-12-07"
   },
   {
+    "id": "a-design-stack-that-produces-repeatable-results",
+    "title": "A Design Stack That Produces Repeatable Results",
+    "author": "Aaron Sagray",
+    "published": "2026-11-10",
+    "kind": "essay",
+    "url": "https://sagray.com/articles/a-design-stack-that-produces-repeatable-results",
+    "description": "Argues that inconsistent agent output is a harness problem, and that for a design org the part of the harness that matters most is the design system, with a woodworker's jig as the running analogy. It sorts the conventions agent tooling settled on by the question each answers: MCP for what the agent can reach, DTCG tokens for exact values, Agent Skills for procedure, `AGENTS.md` as the pointer, and `DESIGN.md` as a portable summary for tools that can't reach the rest. Reading across Astryx, Primer, Atlassian, Carbon, Storybook, Figma, SmartHR and v0, it splits an agent-ready system into six parts: tokens, component metadata generated from source, usage guidance written as checkable rules, example patterns, delivery, and enforcement with gap reporting and evals. The MCP section proposes a starter tool set from `list_components` to `report_gap` and leans on Atlassian's published benchmark, where `DESIGN.md` alone used about 92% more tokens than the MCP server and took longer than no context at all. The author's own team is building that kind of server. Ends with a five-layer reference stack and its owners, a sample repo layout and `AGENTS.md` section, a call on each of Agent Plugins 1.0, A2UI, MCP Apps and llms.txt, and two checklists, one for the system and one for calling a workflow repeatable.",
+    "quote": "Hand-maintained metadata drifts, and an agent will trust drifted metadata completely.",
+    "added_on": "2026-12-07"
+  },
+  {
     "id": "agentic-design-systems-in-2026-with-brad-frost",
     "title": "Agentic Design Systems in 2026 with Brad Frost",
     "author": "Brad Frost, on Chromatic's channel",
