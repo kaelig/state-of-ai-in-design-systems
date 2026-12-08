@@ -236,6 +236,17 @@
     "added_on": "2026-12-07"
   },
   {
+    "id": "how-to-make-design-system-documentation-ai-ready",
+    "title": "How To Make Your Design System Documentation AI-Ready",
+    "author": "Luke Murphy, zeroheight, in Smashing Magazine",
+    "published": "2026-12-08",
+    "kind": "essay",
+    "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+    "description": "What around 1,000 runs of DS ARC, the author's free audit tool, found when it pointed an agent at hundreds of documentation sites. The tool fetches up to 40 pages over plain HTTP, with no browser, and gives the agent eight jobs a developer would ask of the docs, such as choosing between two similar components, listing a prop's allowed values and naming the keyboard interactions. Most failures were in the writing rather than the plumbing. Gaps came up most, props above all: in the pilot, three of four mature systems couldn't answer a props question because the props weren't on the page as text. Prose answers drifted between runs, sharing 28 to 61% of their words, and \"keyboard accessible\" without the keys gave the agent nothing to build from. The fixes follow PJ Onori's Design System Documentation Spec: put the API on the page as data, give every rule a strength of must, must-not, should or should-not, write down the combinations that aren't allowed, and name the keys. Carbon at 56% machine-readability and another system at 44% both passed all eight jobs, which is why the advice is to fill the gaps before restructuring anything. The caveats are stated, including a rubric guideline dropped for favoring systems hosted on zeroheight, where the author is lead design advocate and which sponsored the piece. Ends with two rules for an agent that keeps the docs current and a six-step check to run by hand.",
+    "quote": "The docs had been written for a reader who already knew most of the answers.",
+    "added_on": "2026-12-08"
+  },
+  {
     "id": "agentic-design-systems-in-2026-with-brad-frost",
     "title": "Agentic Design Systems in 2026 with Brad Frost",
     "author": "Brad Frost, on Chromatic's channel",
